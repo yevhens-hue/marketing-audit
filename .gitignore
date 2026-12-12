@@ -1,0 +1,16 @@
+
+# security hygiene
+.env
+.env.*
+!.env.example
+!.env.template
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.DS_Store
+graphify-out/
+playwright-report/
+test-results/
+.turbo/
